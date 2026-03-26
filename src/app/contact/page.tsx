@@ -77,6 +77,7 @@ export default function LandingPage() {
   <div id="faq-contact-1" data-section="faq-contact-1">
       <FaqSplitText
       useInvertedBackground={false}
+      faqsAnimation="slide-up"
       faqs={[
         {
           id: "1",          title: "What are your operating hours?",          content: "Our resort operates 24/7 for guests, while our reception and customer service team are available from 8 AM to 10 PM daily."},
